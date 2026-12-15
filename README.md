@@ -7,7 +7,7 @@
 ## Play online (hosted, no Intel AI)
 **https://sat17vik-lab.github.io/TheLast100L/** (GitHub Pages, served from `docs/`). AQUA uses rule-based analysis in this version.
 
-## DEMOGAMEPLAY
+## DEMO GAMEPLAY
 **https://drive.google.com/file/d/16MISuMe_TOUl9gtZOfnmn8PtogF-FcbO/view?usp=sharing/**
 ## How to run (Intel AI edition, use this for judging)
 1. Clone this repository (or download the ZIP) and open the `intel` folder.
