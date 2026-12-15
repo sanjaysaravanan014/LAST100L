@@ -8,7 +8,7 @@
 **https://sat17vik-lab.github.io/TheLast100L/** (GitHub Pages, served from `docs/`). AQUA uses rule-based analysis in this version.
 
 ## DEMO GAMEPLAY
-**https://drive.google.com/file/d/16MISuMe_TOUl9gtZOfnmn8PtogF-FcbO/view?usp=sharing/**
+**[https://drive.google.com/file/d/16MISuMe_TOUl9gtZOfnmn8PtogF-FcbO/view?usp=sharing/](https://drive.google.com/file/d/1F0pbYcP7cpPqMSU-WgRtuM-R746vVhx8/view?usp=sharing)**
 ## How to run (Intel AI edition, use this for judging)
 1. Clone this repository (or download the ZIP) and open the `intel` folder.
 2. Double-click **START_LAST100.bat**. The black console window is the Intel OpenVINO AI server, so keep it open.
