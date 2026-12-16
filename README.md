@@ -6,7 +6,6 @@
 
 ## Play online (hosted, no Intel AI)
 **https://last-100-litres.onrender.com/** 
-**https://sat17vik-lab.github.io/TheLast100L/** 
 
 ## DEMO GAMEPLAY
 **[https://drive.google.com/file/d/16MISuMe_TOUl9gtZOfnmn8PtogF-FcbO/view?usp=sharing/](https://drive.google.com/file/d/1F0pbYcP7cpPqMSU-WgRtuM-R746vVhx8/view?usp=sharing)**
