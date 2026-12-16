@@ -2,7 +2,7 @@
 
 2042. A city's water supply has collapsed, and you have 100 litres, 72 hours, and four districts that all need more. You are the Emergency City Water Commander.
 
-**Developers:** Satvik P, Sanjay S, Rajath Kiran Gowda, Nandu Krishna KS
+**Developers:** Satvik P, Sanjay S, Rajath Kiran Gowda S, Nandu Krishna KS
 
 ## Play online (hosted, no Intel AI)
 - **Live Game:** [Play Last 100 Litres on Render](https://last-100-litres.onrender.com/) (AQUA uses rule-based analysis in this version.)
