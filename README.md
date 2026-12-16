@@ -274,7 +274,7 @@ DEMO_SCRIPT.md                      The judging demo, step by step
 
 ## 👥 Team
 
-**Developers:** [Satvik P](https://github.com/sat17vik-lab) · [Sanjay S](https://github.com/sanjaysaravanan014) · [Rajath Kiran Gowda S](https://github.com/rajathkiranaids24-dev) · Nandu Krishna KS
+**Developers:** [Satvik P](https://github.com/sat17vik-lab) · [Sanjay S](https://github.com/sanjaysaravanan014) · [Rajath Kiran Gowda S](https://github.com/rajathkiranaids24-dev) · [Nandu Krishna KS](https://github.com/NanduKrishnaNair)
 
 <div align="center">
 <br>
