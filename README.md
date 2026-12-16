@@ -282,4 +282,5 @@ DEMO_SCRIPT.md                      The judging demo, step by step
 </div>
 
 
-Co-authored-by: Satvik P (https://github.com/sat17vik-lab)
+Co-authored-by: [Satvik P](https://github.com/sat17vik-lab) 
+Co-authored-by: [rajath kiran gowda s](https://github.com/rajathkiranaids24-dev) 
