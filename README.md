@@ -69,3 +69,8 @@ To rebuild and re-test locally, run `run-tests-windows.bat` from the repository 
 - `tests/`, `run-tests-windows.bat` — Automated headless Microsoft Edge tests for Windows.
 - `DEMO_SCRIPT.md` — 3-minute judging demo script.
 - `screenshots/` — Game screenshots.
+
+
+Co-authored-by: Satvik P <satvik@example.com>
+Co-authored-by: Rajath Kiran Gowda <rajath@example.com>
+Co-authored-by: Nandu Krishna KS <nandu@example.com>
