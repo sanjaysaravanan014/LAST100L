@@ -71,6 +71,4 @@ To rebuild and re-test locally, run `run-tests-windows.bat` from the repository 
 - `screenshots/` — Game screenshots.
 
 
-Co-authored-by: Satvik P <satvik@example.com>
-Co-authored-by: Rajath Kiran Gowda <rajath@example.com>
-Co-authored-by: Nandu Krishna KS <nandu@example.com>
+Co-authored-by: Satvik P (https://github.com/sat17vik-lab)
