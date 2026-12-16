@@ -1,6 +1,6 @@
 # LAST 100 LITRES
 
-2042. A city's water supply has collapsed, and you have 100 litres, 72 hours, and four districts that all need more. You are the Emergency City Water Commander.
+2042. A city's water supply has collapsed, and you have 100 litres, 72 hours, and four districts that all need more. You are the Emergency City Water Commander
 
 **Developers:** Satvik P, Sanjay S, Rajath Kiran Gowda S, Nandu Krishna KS
 
